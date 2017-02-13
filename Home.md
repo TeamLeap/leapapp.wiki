@@ -12,5 +12,4 @@ Definition Of Done
  - Relevant documentation/diagrams produced and/or updated
 
 Mobility Architecture Diagram
-
 ![](https://drive.google.com/open?id=0B4ELTSXR0MdocDROR0xnOVhUZHM)
