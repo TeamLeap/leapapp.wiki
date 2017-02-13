@@ -13,4 +13,4 @@ Definition Of Done
 
 Mobility Architecture Diagram
 
-![](https://lh4.googleusercontent.com/0qeTYg-PG9G_2tjmo6irBidQYAqD23RJc1WqRmDb-qWyoz-_B6etsWnr_uY7m6Ygpn6mfNDhlZf4MKY=w1440-h668-rw)
+![](https://drive.google.com/open?id=0B4ELTSXR0MdocDROR0xnOVhUZHM)
