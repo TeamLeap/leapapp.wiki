@@ -116,7 +116,7 @@ tag. Swagger UI allows anyone — be it your development team or your end consum
 **DEMO**
 
 Go to http://petstore.swagger.io/ and paste the URI from the ESB where the yaml or json file is located.
-e.g. http://esbsername:port:/rest/yourpackagename/pub/swagger.json
+e.g. http://esbservername:port:/rest/yourpackagename/pub/swagger.json
 
 Click on any resource, e.g. /waterLongLati, to show all details about the resource and
 its parameters. There is also an option to try out the resource.
