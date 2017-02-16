@@ -6,4 +6,4 @@ The goal of Swagger™ is to define a standard, language-agnostic interface to R
 
 * Access to http://editor.swagger.io/
   * Create the definition manually by accessing the Swagger Editor (http://editor.swagger.io/)
-Sample yaml or json file created via the editor
+Sample [yaml](https://drive.google.com/open?id=0B4ELTSXR0MdoSXJFbEdxV3VyRG8) or [json](https://drive.google.com/open?id=0B4ELTSXR0MdoSnQ1VTExUXFnbjg) file created via the editor
