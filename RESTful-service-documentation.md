@@ -12,17 +12,17 @@ Sample [yaml](https://drive.google.com/open?id=0B4ELTSXR0MdoSXJFbEdxV3VyRG8) or 
 
 To help you understand what the definition looks like, take a look at the following sample:
 `
-{
-    "swagger": "2.0",
-    "info": {
-        "title": "EMM Water Location Details",
-        "description": "A service to retrieve EMM water location",
-        "version": "1.0.0"
-    },
-    "host": "wmdev.ekurhuleni.gov.za:5555",
-    "schemes": [
-        "http"
-    ],
+> {
+>     "swagger": "2.0",
+>     "info": {
+>         "title": "EMM Water Location Details",
+>         "description": "A service to retrieve EMM water location",
+>         "version": "1.0.0"
+>     },
+>     "host": "wmdev.ekurhuleni.gov.za:5555",
+>     "schemes": [
+>         "http"
+>     ],
     "basePath": "/rest/EMMWater",
     "produces": [
         "application/json"
@@ -113,7 +113,8 @@ based on the tags that they have been configured with. If no tags have been incl
 configuration of a resource, then the Swagger UI tool automatically groups these under a ‘default’
 tag. Swagger UI allows anyone — be it your development team or your end consumers — to visualize and interact with the API’s resources without having any of the implementation logic in place. It’s automatically generated from your Swagger specification, with the visual documentation making it easy for back end implementation and client side consumption.
 
-DEMO
+**DEMO**
+
 Go to http://petstore.swagger.io/ and paste the URI from the ESB where the yaml or json file is located.
 e.g. http://esbsername:port:/rest/yourpackagename/pub/swagger.json
 
