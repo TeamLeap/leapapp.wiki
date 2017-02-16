@@ -11,13 +11,7 @@ Sample [yaml](https://drive.google.com/open?id=0B4ELTSXR0MdoSXJFbEdxV3VyRG8) or 
 [Read though Swagger Specification](http://swagger.io/specification)
 
 To help you understand what the definition looks like, take a look at the following sample:
-`{
-    "swagger": "2.0",
-    "info": {
-        "title": "EMM Water Location Details",
-        "description": "A service to retrieve EMM water location",
-        "version": "1.0.0"
-    },`
+`
 {
     "swagger": "2.0",
     "info": {
@@ -104,13 +98,16 @@ To help you understand what the definition looks like, take a look at the follow
         }
     }
 }
+`
 
 In the sample above we describe a simple “EMM Water Location Details API”. It has a single URL exposed – “/waterLongLati”. We also describe the successful response, and mention it’s a string as well. A generic 400 error can be received if the “ waterLongLati” contained invalid characters. You can also see that throughout the operation itself we provide additional documentation.
 
 **ESB**
+
 Within ESB, A developer will create a pub folder under your package and copy your json or yaml file (create above) into this folder.
 
 **Using Swagger UI **
+
 All resources for the API are now viewable through the Swagger UI tool. They are grouped together
 based on the tags that they have been configured with. If no tags have been included in the
 configuration of a resource, then the Swagger UI tool automatically groups these under a ‘default’
