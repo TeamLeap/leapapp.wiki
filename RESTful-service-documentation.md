@@ -106,7 +106,7 @@ In the sample above we describe a simple “EMM Water Location Details API”. I
 
 Within ESB, A developer will create a pub folder under your package and copy your json or yaml file (create above) into this folder.
 
-**Using Swagger UI**
+**Using Swagger UI** (hosted locally within EMM infrastructure)
 
 All resources for the API are now viewable through the Swagger UI tool. They are grouped together
 based on the tags that they have been configured with. If no tags have been included in the
