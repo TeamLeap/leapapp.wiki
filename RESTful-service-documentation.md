@@ -11,6 +11,13 @@ Sample [yaml](https://drive.google.com/open?id=0B4ELTSXR0MdoSXJFbEdxV3VyRG8) or 
 [Read though Swagger Specification](http://swagger.io/specification)
 
 To help you understand what the definition looks like, take a look at the following sample:
+`{
+    "swagger": "2.0",
+    "info": {
+        "title": "EMM Water Location Details",
+        "description": "A service to retrieve EMM water location",
+        "version": "1.0.0"
+    },`
 {
     "swagger": "2.0",
     "info": {
