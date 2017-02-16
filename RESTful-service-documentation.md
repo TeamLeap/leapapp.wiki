@@ -8,7 +8,7 @@ The goal of Swagger™ is to define a standard, language-agnostic interface to R
   * Create the definition manually by accessing the Swagger Editor (http://editor.swagger.io/)
 Sample [yaml](https://drive.google.com/open?id=0B4ELTSXR0MdoSXJFbEdxV3VyRG8) or [json](https://drive.google.com/open?id=0B4ELTSXR0MdoSnQ1VTExUXFnbjg) file created via the editor
 
-[Read though Swagger Specification](http://swagger.io/specification)
+* [Read though Swagger Specification](http://swagger.io/specification)
 
 To help you understand what the definition looks like, take a look at the following sample:
 `
