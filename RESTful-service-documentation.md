@@ -12,17 +12,17 @@ Sample [yaml](https://drive.google.com/open?id=0B4ELTSXR0MdoSXJFbEdxV3VyRG8) or 
 
 To help you understand what the definition looks like, take a look at the following sample:
 `
-> {
->     "swagger": "2.0",
->     "info": {
->         "title": "EMM Water Location Details",
->         "description": "A service to retrieve EMM water location",
->         "version": "1.0.0"
->     },
->     "host": "wmdev.ekurhuleni.gov.za:5555",
->     "schemes": [
->         "http"
->     ],
+ {
+     "swagger": "2.0",
+     "info": {
+         "title": "EMM Water Location Details",
+         "description": "A service to retrieve EMM water location",
+         "version": "1.0.0"
+     },
+    "host": "wmdev.ekurhuleni.gov.za:5555",
+     "schemes": [
+         "http"
+     ],
     "basePath": "/rest/EMMWater",
     "produces": [
         "application/json"
