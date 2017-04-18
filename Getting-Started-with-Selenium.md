@@ -2,25 +2,25 @@ WebDriver is a tool for automating testing web applications, and in particular t
 
 Requirements
  - [Selenium Downloads](http://selenium-release.storage.googleapis.com/index.html). A safe choice is the latest version of selenium-server-standalone-x.y.z.jar x, y and z will be digits e.g. 2.4.0 at the time of writing. From now on, we'll refer to this directory as $WEBDRIVER_HOME. 
+ - Now, open your IDE ([Eclipse for Java Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/keplersr1))
 
-Now, open your favourite IDE and:
-
-1. Start a new Java project in your favourite IDE
+1. Start a new Java project in your IDE
 2. Add all the JAR files under $WEBDRIVER_HOME to the CLASSPATH
+
+![Environmental Variable](http://www.adempiere.com/images/c/ce/Classpath_var.PNG)
 
 You can see that WebDriver acts just as a normal Java library does: it's entirely self-contained, and you don't need to remember to start any additional processes or run any installers before using it.
 
 You're now ready to write some code. An easy way to get started is this example, which searches for the term "Cheese" on Google and then outputs the result page's title to the console. You'll start by using the HtmlUnitDriver. This is a pure Java driver that runs entirely in-memory. Because of this, you won't see a new browser window open.
-
     
-package org.openqa.selenium.example;
+    package org.openqa.selenium.example;
 
-import org.openqa.selenium.By;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
-import org.openqa.selenium.htmlunit.HtmlUnitDriver;
+    import org.openqa.selenium.By;
+    import org.openqa.selenium.WebDriver;
+    import org.openqa.selenium.WebElement;
+    import org.openqa.selenium.htmlunit.HtmlUnitDriver;
 
-public class Example  {
+    public class Example  {
     public static void main(String[] args) {
         // Create a new instance of the html unit driver
         // Notice that the remainder of the code relies on the interface,
@@ -43,7 +43,8 @@ public class Example  {
         System.out.println("Page title is: " + driver.getTitle());
 
         driver.quit();
+     }
     }
-}
-    
 
+## Sample projects that you can use as a reference
+Please download them from here.
